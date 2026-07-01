@@ -1,4 +1,4 @@
-package za.co.ordermanagement.DAO;
+package za.co.ordermanagement.dao;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;

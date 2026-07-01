@@ -14,8 +14,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
-import za.co.ordermanagement.DTO.ItemDTO;
-import za.co.ordermanagement.DTO.OrderDTO;
+import za.co.ordermanagement.dto.ItemDTO;
+import za.co.ordermanagement.dto.OrderDTO;
 import za.co.ordermanagement.exception.OrderException;
 import za.co.ordermanagement.service.OrderService;
 import za.co.ordermanagement.service.OrderServiceImpl;

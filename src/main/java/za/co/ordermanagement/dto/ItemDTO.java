@@ -1,4 +1,4 @@
-package za.co.ordermanagement.DTO;
+package za.co.ordermanagement.dto;
 
 public class ItemDTO {
 	private String id;

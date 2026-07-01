@@ -2,7 +2,7 @@ package za.co.ordermanagement.service;
 
 import java.util.List;
 
-import za.co.ordermanagement.DTO.OrderDTO;
+import za.co.ordermanagement.dto.OrderDTO;
 import za.co.ordermanagement.entity.Order;
 
 public interface OrderService {

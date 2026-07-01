@@ -10,10 +10,10 @@ import org.springframework.boot.jackson.autoconfigure.JacksonProperties.Json;
 import org.springframework.stereotype.Service;
 
 import tools.jackson.databind.ObjectMapper;
-import za.co.ordermanagement.DAO.OrderDAO;
-import za.co.ordermanagement.DTO.CategoryDTO;
-import za.co.ordermanagement.DTO.ItemDTO;
-import za.co.ordermanagement.DTO.OrderDTO;
+import za.co.ordermanagement.dao.OrderDAO;
+import za.co.ordermanagement.dto.CategoryDTO;
+import za.co.ordermanagement.dto.ItemDTO;
+import za.co.ordermanagement.dto.OrderDTO;
 import za.co.ordermanagement.entity.Category;
 import za.co.ordermanagement.entity.Item;
 import za.co.ordermanagement.entity.Order;

@@ -1,4 +1,4 @@
-package za.co.ordermanagement.DTO;
+package za.co.ordermanagement.dto;
 
 import java.time.LocalDate;
 import java.util.Date;
