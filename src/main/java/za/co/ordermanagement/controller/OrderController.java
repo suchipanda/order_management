@@ -1,4 +1,7 @@
 package za.co.ordermanagement.controller;
+
+import java.util.List;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.HttpStatusCode;
@@ -14,60 +17,73 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
-import za.co.ordermanagement.dto.ItemDTO;
-import za.co.ordermanagement.dto.OrderDTO;
 import za.co.ordermanagement.exception.OrderException;
 import za.co.ordermanagement.service.OrderService;
 import za.co.ordermanagement.service.OrderServiceImpl;
+import za.co.ordermanagement.service.dto.ItemDTO;
+import za.co.ordermanagement.service.dto.OrderDTO;
 
 @RestController
 @RequestMapping("/api")
 public class OrderController {
-	
+
 	@Autowired
 	private OrderService orderService;
-	
+
 	@PostMapping("/order/create")
 	@ResponseStatus(HttpStatus.CREATED)
-	public ResponseEntity<String> createOrder(@RequestBody OrderDTO orderDto) {		
+	public ResponseEntity<String> createOrder(@RequestBody OrderDTO orderDto) {
 		try {
-			orderDto = orderService.createOrder(orderDto);			
-		}catch (Exception e) {
+			orderDto = orderService.createOrder(orderDto);
+		} catch (Exception e) {
 			e.printStackTrace();
 			throw e;
 		}
-		return new ResponseEntity<>("Order created successfully with id: " +orderDto.getId() ,HttpStatus.CREATED );
-		
+		return new ResponseEntity<>("Order created successfully with id: " + orderDto.getId(), HttpStatus.CREATED);
+
 	}
 
 	@GetMapping("/order/retrive/{id}")
 	public ResponseEntity<OrderDTO> getOrderById(@PathVariable long id) {
 		OrderDTO orderDTO = null;
-		
+
 		try {
 			orderDTO = orderService.getOrderById(id);
 		} catch (Exception e) {
 			e.printStackTrace();
 			throw e;
 		}
-		
-		return new ResponseEntity<>(orderDTO ,HttpStatus.OK );
+
+		return new ResponseEntity<>(orderDTO, HttpStatus.OK);
 	}
-	
+
 	@GetMapping("/orderlist")
-	public String getOrderList() {
-		return "Get all oreders list";
+	public ResponseEntity<List<OrderDTO>> getOrderList() {
+		List<OrderDTO> orderDtoList = null;
+		try {
+			orderDtoList = orderService.getOrderList();
+		} catch (Exception e) {
+			e.printStackTrace();
+			throw e;
+		}
+		return new ResponseEntity<>(orderDtoList, HttpStatus.OK);
 	}
-	
+
 	@PutMapping("/order/update/{id}")
-	public String updateOrder() {
-		return "Order updated by ID";
+	public ResponseEntity<String> updateOrderById(@PathVariable long id, @RequestBody OrderDTO orderDTO) {
+		try {
+			orderService.updateOrderById(id, orderDTO);
+		} catch (Exception e) {
+			e.printStackTrace();
+			throw e;
+		}
+		return new ResponseEntity<>("Order updated successfully by id: " + id, HttpStatus.ACCEPTED);
 	}
-	
+
 	@DeleteMapping("/order/delete/{id}")
-	public String deleteOrderById() {
-		return "Order deleted by ID";
+	public ResponseEntity<String> deleteOrderById(@PathVariable long id) {
+		orderService.deleteOrderById(id);
+		return new ResponseEntity<>("Order deleted successfully by id: " + id, HttpStatus.OK);
 	}
-	
 
 }

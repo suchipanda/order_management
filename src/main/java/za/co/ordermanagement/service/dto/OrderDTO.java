@@ -1,10 +1,10 @@
-package za.co.ordermanagement.dto;
+package za.co.ordermanagement.service.dto;
 
 import java.time.LocalDate;
 import java.util.Date;
 import java.util.List;
 
-import za.co.ordermanagement.entity.Item;
+import za.co.ordermanagement.dao.entity.Item;
 
 public class OrderDTO {
 	private String id;

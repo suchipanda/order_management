@@ -1,0 +1,34 @@
+2026-07-01T19:35:59.035+02:00  INFO 16032 --- [microservice] [main] z.c.o.OrderManagementApplication         : Starting OrderManagementApplication using Java 17.0.12 with PID 16032 (C:\Chinu workspace\ordermanagement\ordermanagement\target\classes started by Reverside in C:\Chinu workspace\ordermanagement\ordermanagement)
+2026-07-01T19:35:59.040+02:00  INFO 16032 --- [microservice] [main] z.c.o.OrderManagementApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-07-01T19:35:59.958+02:00  INFO 16032 --- [microservice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-01T19:36:00.093+02:00  INFO 16032 --- [microservice] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 76 ms. Found 1 JPA repository interface.
+2026-07-01T19:36:00.872+02:00  INFO 16032 --- [microservice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-07-01T19:36:00.890+02:00  INFO 16032 --- [microservice] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-01T19:36:00.890+02:00  INFO 16032 --- [microservice] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-01T19:36:00.969+02:00  INFO 16032 --- [microservice] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1850 ms
+2026-07-01T19:36:01.190+02:00  INFO 16032 --- [microservice] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-01T19:36:01.257+02:00  INFO 16032 --- [microservice] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-01T19:36:01.719+02:00  INFO 16032 --- [microservice] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-01T19:36:01.763+02:00  INFO 16032 --- [microservice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-01T19:36:01.954+02:00  INFO 16032 --- [microservice] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:dcbapp user=ADMIN
+2026-07-01T19:36:01.962+02:00  INFO 16032 --- [microservice] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-01T19:36:01.984+02:00  WARN 16032 --- [microservice] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-01T19:36:02.016+02:00  INFO 16032 --- [microservice] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:dcbapp]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DCBAPP/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-01T19:36:03.229+02:00  INFO 16032 --- [microservice] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-01T19:36:03.349+02:00  INFO 16032 --- [microservice] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-01T19:36:03.450+02:00  INFO 16032 --- [microservice] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-01T19:36:03.579+02:00  WARN 16032 --- [microservice] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-01T19:36:03.926+02:00  INFO 16032 --- [microservice] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:dcbapp'
+2026-07-01T19:36:04.029+02:00  INFO 16032 --- [microservice] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-07-01T19:36:04.044+02:00  INFO 16032 --- [microservice] [main] z.c.o.OrderManagementApplication         : Started OrderManagementApplication in 5.753 seconds (process running for 6.278)
